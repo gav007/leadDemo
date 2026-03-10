@@ -1,0 +1,11 @@
+node_modules
+.env
+.env.local
+.next
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+tsconfig.tsbuildinfo
+.claude/
+/generated/prisma
